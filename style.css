@@ -1,0 +1,143 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FUNDO DA PÁGINA */
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #0f2027, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: 'Press Start 2P', cursive;
+  color: #ffffff;
+}
+
+/* CONTAINER DO JOGO */
+.game-container {
+  width: 360px;
+  padding: 28px 24px;
+
+  background-color: #000;
+  border: 3px solid #00ffd5;
+  border-radius: 12px;
+
+  box-shadow: 0 0 25px rgba(0, 255, 213, 0.6);
+  text-align: center;
+}
+
+/* TÍTULO */
+.game-container h1 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #00ffd5;
+}
+
+/* TEXTOS */
+.game-container p {
+  font-size: 10px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  height: 52px;
+  margin: 16px 0;
+
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+
+  text-align: center;
+  line-height: 52px;
+
+  background-color: #000;
+  color: #00ffd5;
+
+  border: 2px solid #00ffd5;
+  border-radius: 6px;
+
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+/* REMOVE SETINHAS DO INPUT NUMBER */
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* INPUT ATIVO */
+input:focus {
+  box-shadow: 0 0 12px #00ffd5, 0 0 24px rgba(0, 255, 213, 0.6);
+  transform: scale(1.02);
+}
+
+/* BOTÕES */
+button {
+  width: 100%;
+  padding: 14px 0;
+  margin-top: 10px;
+
+  font-family: 'Press Start 2P', cursive;
+  font-size: 12px;
+
+  background-color: #00ffd5;
+  color: #000;
+
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+/* HOVER BOTÃO */
+button:hover {
+  background-color: #00e6c3;
+  box-shadow: 0 0 12px rgba(0, 255, 213, 0.8);
+  transform: translateY(-2px);
+}
+
+/* BOTÃO DESABILITADO */
+button:disabled {
+  background-color: #444;
+  color: #999;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* MENSAGEM DO JOGO */
+#mensagem {
+  margin-top: 18px;
+  font-size: 10px;
+  min-height: 18px;
+}
+
+/* TENTATIVAS */
+#tentativas {
+  margin-top: 10px;
+  font-size: 10px;
+  color: #ffd700;
+}
+
+/* BOTÃO RESTART */
+#btnRestart {
+  margin-top: 16px;
+  background-color: #ff4757;
+  color: #fff;
+  display: none;
+}
+
+#btnRestart:hover {
+  background-color: #ff6b81;
+  box-shadow: 0 0 12px rgba(255, 71, 87, 0.8);
+}
